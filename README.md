@@ -11,6 +11,22 @@ Review, validate and exchange UBL invoices and credit notes from a Windows deskt
 - Receive documents through webhooks, mark invoices as processed and manage partner-specific delivery preferences.
 - Use the public Peppol Directory for searches. The application checks delivery capabilities separately through the configured access point.
 
+## Screenshots
+
+These English-language previews use synthetic data. Select any screenshot to view it at full size.
+
+| Send documents | Invoice preview |
+|:---:|:---:|
+| [![Imported UBL files and their delivery statuses](docs/screenshots/01-send-documents.png)](docs/screenshots/01-send-documents.png) | [![Invoice references, supplier, customer and line items](docs/screenshots/02-invoice-preview.png)](docs/screenshots/02-invoice-preview.png) |
+
+| XML corrections | Delivery review |
+|:---:|:---:|
+| [![Original and proposed XML values side by side](docs/screenshots/03-xml-corrections.png)](docs/screenshots/03-xml-corrections.png) | [![Test recipient and original customer before confirmation](docs/screenshots/04-delivery-review.png)](docs/screenshots/04-delivery-review.png) |
+
+| Document history | Archive in night mode |
+|:---:|:---:|
+| [![Timeline of import, validation and receipt events](docs/screenshots/05-document-history.png)](docs/screenshots/05-document-history.png) | [![Archive search filters and document statuses in night mode](docs/screenshots/06-archive-night.png)](docs/screenshots/06-archive-night.png) |
+
 ## Try the interface
 
 On Windows x64, install the .NET SDK specified by [global.json](global.json). Run these commands from the repository root in PowerShell to render the English dashboard with demo data. This preview needs no database, account or running server.
