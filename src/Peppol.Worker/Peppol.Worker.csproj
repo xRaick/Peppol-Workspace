@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker"><ItemGroup><ProjectReference Include="../Peppol.Infrastructure/Peppol.Infrastructure.csproj" /></ItemGroup><ItemGroup><None Include="../Peppol.Server/appsettings.json" Link="appsettings.json" CopyToOutputDirectory="PreserveNewest" /></ItemGroup></Project>

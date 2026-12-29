@@ -1,0 +1,3 @@
+CREATE TABLE PartnerPolicies (Environment int NOT NULL,Identifier nvarchar(256) NOT NULL,PeppolOnly bit NOT NULL,CONSTRAINT PK_PartnerPolicies PRIMARY KEY (Environment,Identifier));
+CREATE TABLE EmailTests (Id uniqueidentifier NOT NULL PRIMARY KEY,Environment int NOT NULL,ActiveKey nvarchar(16) NULL,Actor nvarchar(max) NOT NULL,State nvarchar(max) NOT NULL,Host nvarchar(max) NOT NULL,Port int NOT NULL,Sender nvarchar(max) NOT NULL,Mailbox nvarchar(max) NOT NULL,MessageId nvarchar(max) NOT NULL,Response nvarchar(max) NOT NULL,Error nvarchar(max) NOT NULL,RequestedUtc datetimeoffset NOT NULL,CompletedUtc datetimeoffset NULL);
+CREATE UNIQUE INDEX IX_EmailTests_ActiveKey ON EmailTests(ActiveKey) WHERE ActiveKey IS NOT NULL;

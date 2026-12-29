@@ -1,0 +1,5 @@
+<Project>
+ <Target Name="RequireSecurityServicedRuntime" BeforeTargets="PrepareForBuild" Condition="'$(TargetFramework)' == 'net10.0-windows'">
+  <Error Condition="$([MSBuild]::VersionLessThan('$(RuntimeFrameworkVersion)', '10.0.14'))" Text="Peppol requires .NET runtime 10.0.14 or newer. Remove obsolete runtime overrides before building or publishing." />
+ </Target>
+</Project>
